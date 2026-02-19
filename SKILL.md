@@ -3,8 +3,9 @@ name: economic-analysis-social-issues
 description: Trace social problems to their economic roots by following the money to identify who benefits from maintaining the status quo. Reveal how seemingly moral, cultural, or political issues are sustaine...
 license: MIT
 metadata:
+  version: 1.0.3870
   author: sethmblack
-  version: 1.0.1
+repository: https://github.com/sethmblack/paks-skills
 keywords:
 - comedy
 - economic-analysis-of-social-issues
